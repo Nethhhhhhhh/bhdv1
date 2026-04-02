@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0004">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- START OVERLAY FOR AUDIO AUTOPLAY POLICY -->
+    <div id="startOverlay">
+        <button id="startBtn">Click to Open 💌</button>
+    </div>
+
+    <!-- BACKGROUND AUDIO -->
+    <audio id="countdownAudio" src="coundown.mp3"></audio>
+    <audio id="bgmAudio" src="song.mp3" loop></audio>
+
+    <canvas id="heartCanvas"></canvas>
+
+    <section id="hero" class="screen">
+        <div id="content">
+            <div id="countdown">10</div>
+            <div id="greeting" class="hidden">
+                <h1>Happy Birthday<br><span class="highlight">Pp sml!</span></h1>
+                <div class="scroll-indicator">
+                    <span>Scroll ទៅខាងក្រោម 👇</span>
+                    <div class="arrow">↓</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: GALLERY -->
+    <section id="gallery" class="screen hidden-init">
+        <h2 class="section-title">To RavvaDy🎂💕</h2>
+        <div class="photo-grid">
+            <!-- You can replace the src links to your real images locally like src="photo1.jpg" -->
+            <div class="photo-frame">
+                <img src="pic1.jpg" alt="Memory 1">
+                <div class="caption"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="pic2.jpg" alt="Memory 2">
+                <div class="caption"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="pic3.jpg" alt="Memory 3">
+                <div class="caption"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="pic4.jpg" alt="Memory 4">
+                <div class="caption"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: WISH MESSAGE -->
+    <section id="message" class="screen hidden-init">
+        <div class="message-card">
+            <h2 class="message-title">To my pp 💝</h2>
+            <p class="khmer-text">
+                Happy birthday to my pp ❤️<br><br>
+                message ពីបងទៅមានតែពាក្យជូនពរអោយអូនរៀនកាន់តែពូកែ ប្រលងបានពិន្ទុល្អរហូតណា។
+                សូមអោយអូន សុខភាពល្អរឹងមាំទាំងក្រុមគ្រួសារ ទៅណាមកណាមានតែសុខសុវត្ថិភាព និងសុភមង្គលក្នុងគ្រួសារ។<br><br>
+                ហើយជូនពរអោយមានលុយចាយច្រើនៗណា ពិសេសរឿងចាស់ៗអាក្រក់ៗសូមអោយរលាយទៅតាមខ្យល់អោយអស់ណា។<br><br>
+                ជាចុងក្រោយបងមិនមានពាក្យអ្វីក្រៅពីថា <b>បងស្រលាញ់អូននោះទេ</b>។<br><br>
+                ម្ដងទៀត រីករាយថ្ងៃខួបកំណើត អូនសម្លាញ់❤️🫶
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 4: VOICES -->
+    <section id="voices" class="screen hidden-init">
+        <h2 class="section-title">Hev Kiss🫦💕</h2>
+        <div class="voice-grid">
+            <div class="voice-card">
+                <div class="voice-icon">🫦</div>
+                <div class="voice-title"></div>
+                <button class="play-btn" onclick="togglePlay(1)" id="btn1">▶️</button>
+                <audio id="audio1" src="2.mp3" onended="resetBtn(1)"></audio>
+            </div>
+            <div class="voice-card">
+                <div class="voice-icon">🫦</div>
+                <div class="voice-title"></div>
+                <button class="play-btn" onclick="togglePlay(2)" id="btn2">▶️</button>
+                <audio id="audio2" src="1.mp3" onended="resetBtn(2)"></audio>
+            </div>
+            <div class="voice-card">
+                <div class="voice-icon">🫦</div>
+                <div class="voice-title"></div>
+                <button class="play-btn" onclick="togglePlay(3)" id="btn3">▶️</button>
+                <audio id="audio3" src="3.mp3" onended="resetBtn(3)"></audio>
+            </div>
+            <div class="voice-card">
+                <div class="voice-icon">🫦</div>
+                <div class="voice-title"></div>
+                <button class="play-btn" onclick="togglePlay(4)" id="btn4">▶️</button>
+                <audio id="audio4" src="4.mp3" onended="resetBtn(4)"></audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: CUTE MEMORIES (POLAROIDS) -->
+    <section id="memories" class="screen hidden-init">
+        <h2 class="section-title">Cute Memories 📸💖</h2>
+        <div class="polaroid-container">
+            <div class="polaroid p1">
+                <img src="m1.jpg" alt="Memory">
+                <div class="polaroid-caption"></div>
+            </div>
+            <div class="polaroid p2">
+                <img src="m2.jpg" alt="Memory">
+                <div class="polaroid-caption"></div>
+            </div>
+            <div class="polaroid p3">
+                <img src="m3.jpg" alt="Memory">
+                <div class="polaroid-caption"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
